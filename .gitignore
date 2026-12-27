@@ -1,0 +1,30 @@
+# Java / Spring Boot
+target/
+*.class
+*.jar
+*.war
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# Node / React
+node_modules/
+dist/
+build/
+.vite/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.tmp
+*.swp
