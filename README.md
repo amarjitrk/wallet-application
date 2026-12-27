@@ -73,4 +73,4 @@ mvn test
 Unit tests cover credit, debit, insufficient balance, invalid amounts, and transaction persistence behavior. A repository-level locking query is included for MySQL.
 
 ## Notes / production considerations
-This is intentionally a small interview exercise, not a production banking platform. A production system should additionally consider authentication/authorization, idempotency keys for retry-safe mutations, audit controls, rate limiting, reconciliation, currency support, and observability. A database constraint also protects against negative persisted balances. The demo account seeder is for local evaluation only.
+This is not intended to be a production banking platform. A production system should additionally consider authentication/authorization, idempotency keys for retry-safe mutations, audit controls, rate limiting, reconciliation, currency support, and observability. A database constraint also protects against negative persisted balances. The demo account seeder is for local evaluation only.
